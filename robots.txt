@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://meteostation.hugoperezvigo.es/sitemap.xml
